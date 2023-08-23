@@ -10,7 +10,7 @@ Constructor; creates an object that can be used to connect to the server. After 
 **Example**  
 The following `doConnect()` function uses the Af2NetConnection constructor to create a new connection and connect to the server.
 
-`function doConnect() {`  
+`prvate void doConnect() {`  
   `// Make a new connection object`  
   `connection = new Af2NetConnection();`  
   `// Get the name of the server from user input`  
