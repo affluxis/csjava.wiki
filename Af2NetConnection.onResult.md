@@ -13,11 +13,11 @@ Event handler; invoked when a server responds with a message.
 The following example writes data about the result of a server-to-client (return) call.
 
 `connection.onResult(c -> {`  
-  `log += 'Application status.\n';`  
-  `log += 'Method: ' + info.method + '\n';`  
-  `log += 'Application: ' + info.application + '\n';`  
+  `Log.d("affluxis", "Application status.");`  
+  `Log.d("affluxis", "Method: " + info.method);`  
+  `Log.d("affluxis", "Application: " + info.application);`  
   `return null;`  
-`}`
+`});`
 
 **See also**  
 [Af2NetConnection.call](https://github.com/affluxis/af2_cscjava/wiki/Af2NetConnection.call), [Af2NetConnection.close](https://github.com/affluxis/af2_cscjava/wiki/Af2NetConnection.close), [Af2NetConnection.connect](https://github.com/affluxis/af2_cscjava/wiki/Af2NetConnection.connect), [Af2NetConnection.onStatus](https://github.com/affluxis/af2_cscjava/wiki/Af2NetConnection.onStatus)
