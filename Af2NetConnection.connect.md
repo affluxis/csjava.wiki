@@ -17,8 +17,8 @@ Method; connects to an application instance on the server. If you want to use th
 
 To distinguish among different instances of a single application, pass a value for `instanceName` as part of `targetURI`. For example, you may want to give different groups of people access to the same application without having them interact with each other. To do so, you can open multiple chat rooms at the same time, as shown below.
 
-`nc.connect('subdomain.domain.com/chatApp/peopleWhoSew');`  
-`nc.connect('subdomain.domain.com/chatApp/peopleWhoKnit');`
+`nc.connect("subdomain.domain.com/chatApp/peopleWhoSew");`  
+`nc.connect("subdomain.domain.com/chatApp/peopleWhoKnit");`
 
 **Example**  
 The following example connects to the `funAndGames` application on the server.
