@@ -12,12 +12,12 @@ Event handler; invoked when a status change or error is posted for the `Af2NetCo
 **Example**  
 The following example writes data about the connection to a log file.
 
-`- (void)onStatus:(Af2Status *)info {`  
-  `NSLog(@"%@", @"Recording stream status");`  
-  `NSLog(@"%@%@", @"Event: ", [info code]);`  
-  `NSLog(@"%@%@", @"Type: ", [info level]);`  
-  `NSLog(@"%@%@", @"Message: ", [info descript]);`  
-`}`
+`reconnection.onStatus(c -> {`  
+  `Log.d("affluxis", "Recording stream status");`  
+  `Log.d("affluxis", "Event: " + info.code);`  
+  `Log.d("affluxis", "Type: " + info.level);`  
+  `Log.d("affluxis", "Message: " + info.descript);`  
+`});`
 
 **See also**  
 [Af2NetConnection.call](https://github.com/affluxis/af2_cscjava/wiki/Af2NetConnection.call), [Af2NetConnection.close](https://github.com/affluxis/af2_cscjava/wiki/Af2NetConnection.close), [Af2NetConnection.connect](https://github.com/affluxis/af2_cscjava/wiki/Af2NetConnection.connect), [Af2NetConnection.onResult](https://github.com/affluxis/af2_cscjava/wiki/Af2NetConnection.onResult)
