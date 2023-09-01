@@ -7,7 +7,7 @@ Read-only property; a string that specifies the name of the current sound captur
 **Example**  
 The following example displays the name of the default microphone in the Console window.
 
-`myMic = Af2Microphone.get();`  
+`myMic = Af2Microphone.get(this);`  
 `Log.d("affluxis", "The microphone name is: " + myMic.name);`
 
 **See also**  
