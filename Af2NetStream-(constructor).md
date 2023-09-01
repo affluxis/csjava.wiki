@@ -14,7 +14,7 @@ Constructor; creates a stream that can be used for publishing (sending) or playi
 The following example shows how a publishing client and a subscribing client can connect to the server and then open an application stream for sending (publishing) or receiving (playing) data over this connection.
 
 `// Publishing client contains this code.`  
-`connection = new Af2NetConnection(); // create NetConnection object`  
+`connection = new Af2NetConnection(); // create Af2NetConnection object`  
 `connection.connect("subdomain.domain.com/app"); // connect to the server`  
 `myStream = new Af2NetStream(connection); // open app stream within connection`  
 `myStream.publish("myWeddingVideo"); // publish data over this stream`  
