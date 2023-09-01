@@ -1,7 +1,7 @@
 **Usage**  
 `Af2Camera.get(context, [index])`
 
-**Parameters**
+**Parameters**  
 `context` - An interface to global information about an application environment.    
 `index` - An optional zero-based integer that specifies which camera to get, as determined from the array returned by `Af2Camera.names`. To get the default camera (which is recommended for most applications), omit this parameter.
 
