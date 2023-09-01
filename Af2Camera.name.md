@@ -7,7 +7,7 @@ Read-only property; a string that specifies the name of the current camera, as r
 **Example**  
 The following example displays the name of the default camera in the Log window.
 
-`myCam = Af2Camera.get();`  
+`myCam = Af2Camera.get(this);`  
 `Log.d("affluxis", "The camera name is: " + myCam.name);`
 
 **See also**  
