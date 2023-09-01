@@ -8,7 +8,7 @@ Read-only class property; retrieves an array of strings reflecting the names of 
 The following example uses the default camera.
 
 `camArray = Af2Camera.names;`  
-`if(camArray.length > 1) Af2System.showSettings(3);`
+`if(camArray.length > 1) Af2System.showSettings(this, 3);`
 
 **See also**  
 [Af2Camera.get](https://github.com/affluxis/af2_cscjava/wiki/Af2Camera.get), [Af2Camera.index](https://github.com/affluxis/af2_cscjava/wiki/Af2Camera.index)
