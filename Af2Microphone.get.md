@@ -15,7 +15,7 @@ Method; returns a reference to a Af2Microphone object for capturing audio. To ac
 **Example**  
 The following example lets the user specify the default microphone.
 
-`Af2System.showSettings(2);`  
+`Af2System.showSettings(this, 2);`  
 `myMic = Af2Microphone.get(this);`
 
 **See also**  
