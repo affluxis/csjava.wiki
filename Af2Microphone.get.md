@@ -1,7 +1,8 @@
 **Usage**  
-`Af2Microphone.get([index])`
+`Af2Microphone.get(context, [index])`
 
 **Parameters**  
+`context` - An interface to global information about an application environment.  
 `index` - An optional zero-based integer that specifies which microphone to get, as determined from the array returned by `Af2Microphone.names`. To get the default microphone (which is recommended for most applications), omit this parameter.
 
 **Returns**  
@@ -15,7 +16,7 @@ Method; returns a reference to a Af2Microphone object for capturing audio. To ac
 The following example lets the user specify the default microphone.
 
 `Af2System.showSettings(2);`  
-`myMic = Af2Microphone.get();`
+`myMic = Af2Microphone.get(this);`
 
 **See also**  
 [Af2Microphone.index](https://github.com/affluxis/af2_cscjava/wiki/Af2Microphone.index), [Af2Microphone.names](https://github.com/affluxis/af2_cscjava/wiki/Af2Microphone.names), [Af2NetStream.attachAudio](https://github.com/affluxis/af2_cscjava/wiki/Af2NetStream.attachAudio)
