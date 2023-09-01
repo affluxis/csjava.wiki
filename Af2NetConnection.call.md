@@ -1,5 +1,5 @@
 **Usage**  
-`myConnection.call(contexr, remoteMethod [, resultBool, pN])`
+`myConnection.call(context, remoteMethod [, resultBool, pN])`
 
 **Parameters**    
 `context` - An interface to global information about an application environment.  
