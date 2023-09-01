@@ -8,7 +8,6 @@
 A Af2NetConnection object.
 
 **Description**  
-`context` - An interface to global information about an application environment.  
 Constructor; creates an object that can be used to connect to the server. After creating the Af2NetConnection object, use `Af2NetConnection.connect` to make the actual connection.
 
 **Example**  
