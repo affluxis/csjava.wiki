@@ -1,7 +1,8 @@
 **Usage**  
 `Af2Camera.get(context, [index])`
 
-**Parameters**  
+**Parameters**
+`context` - An interface to global information about an application environment.    
 `index` - An optional zero-based integer that specifies which camera to get, as determined from the array returned by `Af2Camera.names`. To get the default camera (which is recommended for most applications), omit this parameter.
 
 **Returns**  
@@ -13,7 +14,7 @@ Method; returns a reference to a Af2Camera object for capturing video. To actual
 **Example**  
 The following example captures and displays video locally within an object named `myVid`.
 
-`myCam = Af2Camera.get();`  
+`myCam = Af2Camera.get(this);`  
 `myRndr = myCam.getRenderer();`  
 `myView.addView(myRndr);`
 
