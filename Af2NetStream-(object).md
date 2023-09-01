@@ -10,18 +10,18 @@ Multiple streams can be open simultaneously over one connection, but each stream
 
 `// These lines begin broadcasting`  
 `nc = new Af2NetConnection(this); // create connection object`  
-`nc.connect('subdomain.domain.com/App'); // connect to the server`  
+`nc.connect("subdomain.domain.com/App"); // connect to the server`  
 `ns = new Af2NetStream(this, nc); // open stream within connection`  
 `ns.attachAudio(Af2Microphone.get(this)); // capture audio`  
 `ns.attachVideo(Af2Camera.get(this)); // capture video`  
-`ns.publish('todays_news'); // begin broadcasting`  
+`ns.publish("todays_news"); // begin broadcasting`  
 
 `// These lines open a stream to play the video portion of the broadcast`  
 `// inside a Video object named myVideoArea.`  
 `// The audio is played through the standard output device - you don't`  
 `// need to issue a separate command to hear the audio.`  
-`ns2 = new Af2NetStream(this, nc); // open another stream over the same connectionn`  
+`ns2 = new Af2NetStream(this, nc); // open another stream over the same connection`  
 `rndr = ns2.getRenderer(); // get playback video feed`  
-`ns2.play('todays_news'); // play uses the same name as publish, above`  
+`ns2.play("todays_news"); // play uses the same name as publish, above`  
 
 In the previous example, note that the publisher calls an `attachVideo` method. The publisher calls `Af2NetStream.attachVideo` to connect a video feed to a stream. The subscriber calls `Af2NetStream.getRenderer` to get playback video feed; the incoming video is displayed inside this object. Note also that although the publisher calls an `attachAudio` method, the subscriber does not. This is because audio sent through a stream is played through the subscriber’s standard audio output device by default; the subscriber doesn’t have to attach the incoming audio to an object.
