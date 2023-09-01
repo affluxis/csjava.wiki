@@ -2,7 +2,7 @@
 `new Af2NetStream(context, netConnection)`
 
 **Parameters**  
-`context` - An Interface to global information about an application environment.  
+`context` - An interface to global information about an application environment.  
 `netConnection` - A Af2NetConnection object to communicate with the server.
 
 **Returns**  
