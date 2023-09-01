@@ -1,7 +1,8 @@
 **Usage**  
-`new Af2NetStream(netConnection)`
+`new Af2NetStream(context, netConnection)`
 
 **Parameters**  
+`context` - An Interface to global information about an application environment.  
 `netConnection` - A Af2NetConnection object to communicate with the server.
 
 **Returns**  
@@ -14,9 +15,9 @@ Constructor; creates a stream that can be used for publishing (sending) or playi
 The following example shows how a publishing client and a subscribing client can connect to the server and then open an application stream for sending (publishing) or receiving (playing) data over this connection.
 
 `// Publishing client contains this code.`  
-`connection = new Af2NetConnection(); // create Af2NetConnection object`  
+`connection = new Af2NetConnection(this); // create Af2NetConnection object`  
 `connection.connect("subdomain.domain.com/app"); // connect to the server`  
-`myStream = new Af2NetStream(connection); // open app stream within connection`  
+`myStream = new Af2NetStream(this, connection); // open app stream within connection`  
 `myStream.publish("myWeddingVideo"); // publish data over this stream`  
 
 `// Subscribing client contains this code.`  
@@ -25,9 +26,9 @@ The following example shows how a publishing client and a subscribing client can
 `// because the scripts are running on different machines.`  
 `// However, the parameters used with connect() and play() below`  
 `// must be the same as those used with connect() and publish() above.`  
-`connection = new Af2NetConnection();`  
+`connection = new Af2NetConnection(this);`  
 `connection.connect("subdomain.domain.com/app");`  
-`myStream = new Af2NetStream(connection);`  
+`myStream = new Af2NetStream(this, connection);`  
 `myStream.play("myWeddingVideo");`
 
 **See also**  
