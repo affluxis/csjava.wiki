@@ -1,7 +1,8 @@
 **Usage**  
-`myStream.onStatus = function(info) {`  
+`myStream.onStatus(info -> {`  
   `// Your code here`  
 `}`
+
 
 **Parameters**  
 `info` - A parameter defined according to the status message.
