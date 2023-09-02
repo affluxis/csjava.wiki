@@ -7,7 +7,7 @@ Read-only property; an integer that specifies the maximum amount of bandwidth th
 **Example**  
 The following example displays camera's bandwidth.
 
-`Log.d("affluxis", "bandwidth: " + myCam.bandwidth);`
+`Log.d("affluxis", "Bandwidth: " + myCam.bandwidth);`
 
 **See also**  
 [Af2Camera.setQuality](https://github.com/affluxis/af2_cscjava/wiki/Af2Camera.setQuality)
