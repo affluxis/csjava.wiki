@@ -1,7 +1,7 @@
 **Usage**  
-`myConnection.onResult = function(info) {`  
+`myConnection.onResult(info -> {`  
   `// Your code here`  
-`}`
+`});`
 
 **Parameters**  
 `info` - A parameter defined according to the result.
