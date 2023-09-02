@@ -1,5 +1,5 @@
 **Usage**  
-`Af2Camera.get(context, [index])`
+`Af2Camera.get(context [, index])`
 
 **Parameters**  
 `context` - An interface to global information about an application environment.    
