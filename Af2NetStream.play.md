@@ -10,12 +10,12 @@ Method; feeds streaming audio and video being published on the server to the cli
 **Example**  
 The following examples show some ways to use this method to play back live streams.
 
-`myConnection = new Af2NetConnection();`  
+`myConnection = new Af2NetConnection(this);`  
 `myConnection.connect('subdomain.domain.com/appName/appInstance');`  
-`dstStream = new Af2NetStream(myConnection);`  
+`dstStream = new Af2NetStream(this, myConnection);`  
 `rndr = dstStream.getRenderer();`  
 `// To play a live stream named 'stephen' being published elsewhere`  
 `dstStream.play('stephen');`
 
 **See also**  
-[Af2NetStream.close](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.close), [Af2NetStream.publish](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.publish)
+[Af2NetStream.close](https://github.com/affluxis/af2_cscjava/wiki/Af2NetStream.close), [Af2NetStream.publish](https://github.com/affluxis/af2_cscjava/wiki/Af2NetStream.publish)
