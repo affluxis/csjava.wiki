@@ -10,7 +10,7 @@ Method; starts capturing video from the specified source, or stops capturing if 
 **Example**  
 The following function publishes a stream containing the camera output.
 
-`function pubLive() {`  
+`private void pubLive() {`  
   `// Create a new source stream.`  
   `srcStream = new Af2NetStream(this, connection);`  
   `// Attach the camera activity to the source stream. This`  
