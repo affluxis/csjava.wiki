@@ -1,10 +1,10 @@
 **Usage**  
-`myConnection.onResult = function(infoObject) {`  
+`myConnection.onResult = function(info) {`  
   `// Your code here`  
 `}`
 
 **Parameters**  
-`infoObject` - A parameter defined according to the result.
+`info` - A parameter defined according to the result.
 
 **Description**  
 Event handler; invoked when a server responds with a message.
