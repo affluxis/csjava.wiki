@@ -9,13 +9,13 @@ The following code returns information on the array of audio devices.
 
 `allMicNames = Af2Microphone.names;`  
 `for(i = 0; i < allMicNames.length; i++) {`  
-  `console.log(allMicNames[i]);`  
+  `Log.d(allMicNames[i]);`  
 `}`
 
 For example, the following information could be displayed:
 
-`[0]: Crystal SoundFusion(tm)`  
-`[1]: USB Audio Device`  
+`Crystal SoundFusion(tm)`  
+`USB Audio Device`  
 
 **See also**  
 [Af2Microphone.name](https://github.com/affluxis/af2_cscjava/wiki/Af2Microphone.name)
