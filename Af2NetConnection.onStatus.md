@@ -1,5 +1,5 @@
 **Usage**  
-`myConnection.onStatus = function(infoObject) {`  
+`reconnection.onStatus(info -> {`  
   `// Your code here`  
 `}`
 
@@ -12,7 +12,7 @@ Event handler; invoked when a status change or error is posted for the `Af2NetCo
 **Example**  
 The following example writes data about the connection to a log file.
 
-`reconnection.onStatus(c -> {`  
+`reconnection.onStatus(info -> {`  
   `Log.d("affluxis", "Recording stream status");`  
   `Log.d("affluxis", "Event: " + info.code);`  
   `Log.d("affluxis", "Type: " + info.level);`  
