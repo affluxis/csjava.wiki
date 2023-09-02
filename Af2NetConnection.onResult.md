@@ -12,7 +12,7 @@ Event handler; invoked when a server responds with a message.
 **Example**  
 The following example writes data about the result of a server-to-client (return) call.
 
-`connection.onResult(c -> {`  
+`connection.onResult(info -> {`  
   `Log.d("affluxis", "Application status.");`  
   `Log.d("affluxis", "Method: " + info.method);`  
   `Log.d("affluxis", "Application: " + info.application);`  
