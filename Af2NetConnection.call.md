@@ -16,5 +16,5 @@ The following function checks for a message, sends it, then clears the local str
   `Af2Message msg = new Af2Message();`  
   `msg.name = "affluxis";`  
   `connection.call("message", false, msg);`  
-  `msg = "";`  
+  `msg.name = "";`  
 `}`
