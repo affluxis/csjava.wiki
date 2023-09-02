@@ -2,7 +2,7 @@
 `myStream.attachVideo(source)`
 
 **Parameters**  
-`source` - The source of the video transmission. Valid values are a Af2Camera object (which starts capturing video) and undefined.
+`source` - The source of the video transmission. Valid values are a Af2Camera object (which starts capturing video) and `null`.
 
 **Description**  
 Method; starts capturing video from the specified source, or stops capturing if source is undefined. This method is available only to the publisher of the specified stream. After attaching the video source, you must call `Af2NetStream.publish` to actually begin transmitting. Subscribers who want to display the video must call the `Af2NetStream.play` and `Af2NetStream.getRenderer` methods to display the video. 
