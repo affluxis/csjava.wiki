@@ -12,7 +12,7 @@ The following function publishes a stream containing the camera output.
 
 `function pubLive() {`  
   `// Create a new source stream.`  
-  `srcStream = new Af2NetStream(connection);`  
+  `srcStream = new Af2NetStream(this, connection);`  
   `// Attach the camera activity to the source stream. This`  
   `// call causes a warning message to show which service is`  
   `// requesting access. It also gives the user the option of`  
