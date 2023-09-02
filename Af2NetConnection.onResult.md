@@ -1,6 +1,7 @@
 **Usage**  
 `myConnection.onResult(info -> {`  
   `// Your code here`  
+  `return null;`  
 `});`
 
 **Parameters**  
