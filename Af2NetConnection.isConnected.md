@@ -8,11 +8,10 @@ Read-only property; a Boolean value indicating whether the client is connected t
 The following example is attached to a toggle push button. When the user clicks the button, if the user is connected to the server, the connection is closed. If the user is not connected, a connection is established.
 
 `private void onCLick() {`  
-  `if(connection.isConnected == true) {`  
-    `connection.close(); `  
-  `} else {`  
-    `connection.connect(myURI);`  
-  `}`  
+  `function onCLick() {`  
+  `if(connection.isConnected === true) connection.close(); `  
+  `else connection.connect(myURI);`  
+`}`
 `}`
 
 **See also**  
