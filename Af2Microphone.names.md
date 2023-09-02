@@ -9,7 +9,7 @@ The following code returns information on the array of audio devices.
 
 `allMicNames = Af2Microphone.names;`  
 `for(i = 0; i < allMicNames.length; i++) {`  
-  `debugWindow += "[" + i + "]: " + allMicNames[i] + "\r\n";`  
+  `console.log(allMicNames[i]);`  
 `}`
 
 For example, the following information could be displayed:
