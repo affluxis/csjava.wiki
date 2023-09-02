@@ -20,7 +20,7 @@ The following example shows how to publish and then play back a stream.
 `connection.connect("subdomain.domain.com/appName/appInstance");`  
 `srcStream = new Af2NetStream(this, connection);`  
 `srcStream.publish("stephen");`  
-`srcStream.attachVideo(Af2Camera.get());`  
+`srcStream.attachVideo(Af2Camera.get(this));`  
   
 `// To stop publishing and recording`  
 `srcStream.publish(false);`  
