@@ -11,7 +11,7 @@ Method; stops publishing or playing all data on the stream, and makes the stream
 **Example**  
 The following onDisconnect() function closes a stream.
 
-`function onDisconnect() {`  
+`private void onDisconnect() {`  
   `// Stops publishing the stream.`  
   `srcStream.close();`  
   `// Deletes the source stream connection. With no source`  
@@ -21,4 +21,5 @@ The following onDisconnect() function closes a stream.
 `}`
 
 **See also**  
+[Af2NetStream.play](https://github.com/affluxis/af2_cscjava/wiki/Af2NetStream.play), [Af2NetStream.publish](https://github.com/affluxis/af2_cscjava/wiki/Af2NetStream.publish)
 
