@@ -19,5 +19,5 @@ The following examples show a few ways shared objects are called within client p
 `// Create a remote shared object that is persistent on the server`  
 `nc = new Af2NetConnection(this);`  
 `nc.connect("subdomain.domain.com/chat/room3");`  
-`so = Af2SharedObject.getRemote("users", true);`  
+`so = Af2SharedObject.get("users", true);`  
 `so.connect(nc);`
