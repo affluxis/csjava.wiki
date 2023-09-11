@@ -11,7 +11,7 @@ Method; connects to a remote shared object on the server through the specified c
 The following example connects to a shared object and initializes it.
 
 `function getMaster() {`  
-  `log.d("getMaster called");`  
+  `Log.d("affluxis", "getMaster called");`  
   `master = Af2SharedObject.get("master", true);`  
   `master.onSync(listVal -> {`  
     `Gson gs = new Gson();`  
@@ -21,7 +21,7 @@ The following example connects to a shared object and initializes it.
     `JsonElement je = jp.parse(jo.toString());`  
     `Param param = gs.fromJson(je, Param.class);`  
     `getPlayList();`  
-    `trace("SO: " + param.name);`  
+    `Log.d("affluxis", "SO: " + param.name);`  
   `});`  
   `master.connect(con);`  
 `}`
