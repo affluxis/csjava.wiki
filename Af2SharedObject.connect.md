@@ -13,10 +13,16 @@ The following example connects to a shared object and initializes it.
 `function getMaster() {`  
   `log.d("getMaster called");`  
   `master = Af2SharedObject.get("master", true);`  
-  `master.onSync = function (listVal) {`  
+  `master.onSync(listVal -> {`  
+    `Gson gs = new Gson();`  
+    `JsonParser jp = new JsonParser();`  
+    `LinkedTreeMap pl = (LinkedTreeMap) master.data.get(currentPlaylist);`  
+    `JsonObject jo = gs.toJsonTree(pl).getAsJsonObject();`  
+    `JsonElement je = jp.parse(jo.toString());`  
+    `Param param = gs.fromJson(je, Param.class);`  
     `getPlayList();`  
-    `trace("SO: " + so.data[currentPlaylist]);`  
-  `}`  
+    `trace("SO: " + param.name);`  
+  `});`  
   `master.connect(con);`  
 `}`
 
