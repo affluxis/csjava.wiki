@@ -1,7 +1,7 @@
 **Usage**  
-`Af2SharedObject.onSync = function(list) {`  
-  `return;`  
-`};`
+`so.onSync(infoObject -> {`  
+  `// Your code here`  
+`});`
 
 **Parameters**  
 `list` - An array of objects that contain information about the properties of a shared object that have changed since the last time the `onSync` method was called. The following lists the codes and meanings for the properties.
@@ -23,7 +23,7 @@ The following example creates a function that is invoked whenever a property of 
 `// the list parameter is an array of objects containing information`  
 `// about successfully changed properties`  
 `// from the last time onSync() was called`  
-`so.onSync = function(list) {`  
+`so.onSync(info -> {`  
   `if (list.code == "success") {`  
     `// deal with the "success" case`  
   `} else if (list.code == "change") {`  
@@ -33,7 +33,7 @@ The following example creates a function that is invoked whenever a property of 
   `} else if (list.code == "clear") {`  
     `// deal with the "clear" case`  
   `}`  
-`}`  
+`});`  
 
 **See also**  
 [Af2SharedObject.data](https://github.com/affluxis/af2_cscjava/wiki/Af2SharedObject.data)
