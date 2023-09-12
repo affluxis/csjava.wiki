@@ -11,7 +11,7 @@ Read-only property; the collection of attributes assigned to the `data` property
 `so.setProperty("adminPrivileges", currentUserIsAdmin);`  
 `so.setProperty("userName", currentUserName);`
 
-All attributes of a shared object’s `data` property are available to all clients connected to the shared object, and all of them are saved if the object is persistent. If you assign `undefined` to the attribute of a remote shared object, the server deletes the attribute, and `Af2SharedObject.onSync` is invoked with a code property of `delete`.
+All attributes of a shared object’s `data` property are available to all clients connected to the shared object, and all of them are saved if the object is persistent. If you assign `null` to the attribute of a remote shared object, the server deletes the attribute, and `Af2SharedObject.onSync` is invoked with a code property of `delete`.
 
 **Example**  
 The following example sets the current stream to the user’s selection.
