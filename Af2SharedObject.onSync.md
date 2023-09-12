@@ -1,5 +1,5 @@
 **Usage**  
-`so.onSync(listObject -> {`  
+`so.onSync(list -> {`  
   `// Your code here`  
 `})`
 
