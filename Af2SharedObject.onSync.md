@@ -26,11 +26,11 @@ The following example creates a function that is invoked whenever a property of 
 `so.onSync(list -> {`  
   `if (list.code.equals("success")) {`  
     `// deal with the "success" case`  
-  `} else if (list.code == "change") {`  
+  `} else if (list.code.equals("change")) {`  
     `// deal with the "change" case`  
-  `} else if (list.code == "delete") {`  
+  `} else if (list.code.equals("delete")) {`  
     `// deal with the "delete" case`  
-  `} else if (list.code == "clear") {`  
+  `} else if (list.code.equals("clear")) {`  
     `// deal with the "clear" case`  
   `}`  
 `});`  
