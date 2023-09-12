@@ -5,6 +5,9 @@
 Read-only property; the collection of attributes assigned to the `data` property of the object; these attributes can be shared and/or stored. Each attribute can be an object of any of the basic Java types — Array, Number, Boolean, and so on. For example, the following lines assign values to various aspects of a shared object:
 
 `itemsArray = new int[3];`  
+`itemsArray[0] = 101;`  
+`itemsArray[1] = 346;`  
+`itemsArray[2] = 483;`  
 `currentUserIsAdmin = true;`  
 `currentUserName = "Ramona";`  
 `so.setProperty("itemNumbers", itemsArray);`  
