@@ -3,7 +3,7 @@
 
 **Parameters**  
 `methodName` - The name of a method on a client shared object instance. For example, if you specify `doSomething`, the client must invoke the `Af2SharedObject.onSend` method, with all the `pN` parameters.  
-`pN` - Parameters of any JavaScript object, including references to other Java objects. These parameters are passed to the specified `onResult` event handler when it executes on the client runtime.
+`pN` - Parameters of any JavaScript object, including references to other Java objects. These parameters are passed to the specified `onSend` event handler when it executes on the client runtime.
 
 **Description**  
 Method; executes a method in a client and server-side scripts. You can use `Af2SharedObject.send` to asynchronously execute a method on all the clients subscribing to a shared object.
