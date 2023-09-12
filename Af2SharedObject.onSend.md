@@ -1,7 +1,7 @@
 **Usage**  
-`so.onSend = function(infoObject) {`  
+`so.onSync(infoObject -> {`  
   `// Your code here`  
-`}`
+`})`
 
 **Parameters**  
 `infoObject` - A parameter defined according to the result.
