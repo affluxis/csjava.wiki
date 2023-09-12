@@ -1,5 +1,5 @@
 **Usage**  
-`so.onSync(infoObject -> {`  
+`so.onSend(infoObject -> {`  
   `// Your code here`  
 `})`
 
@@ -13,9 +13,9 @@ Event handler; invoked when a remote shared object invokes the `send` command.
 The following example writes data about the result of a `Af2SharedObject.send` command.
 
 `so.onSend = function(info) {`  
-  `log += info.method + '\n';`  
-  `log += info.parameters + '\n';`  
+  `Log.d("affluxis", info.method);`  
+  `Log.d("affluxis", info.parameters);`  
 `}`
 
 **See also**  
-[Af2SharedObject.send](https://github.com/affluxis/af2_cscjs/wiki/Af2SharedObject.send)
+[Af2SharedObject.send](https://github.com/affluxis/af2_cscjava/wiki/Af2SharedObject.send)
