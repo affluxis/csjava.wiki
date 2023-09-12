@@ -16,5 +16,3 @@ This example uses the `Af2SharedObject.setProperty` method to create the propert
 `myInfo = Af2SharedObject.get("foo");`  
 `myInfo.setProperty("city", param);`  
 
-**See also**  
-[Af2SharedObject.getProperty](https://github.com/affluxis/af2_cscjava/wiki/Af2SharedObject.data)
