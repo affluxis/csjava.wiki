@@ -15,7 +15,7 @@ The following example writes data about the result of a `Af2SharedObject.send` c
 `so.onSend(infoObject -> {`  
   `Log.d("affluxis", info.method);`  
   `Log.d("affluxis", info.parameters);`  
-`})`
+`});`
 
 **See also**  
 [Af2SharedObject.send](https://github.com/affluxis/af2_cscjava/wiki/Af2SharedObject.send)
