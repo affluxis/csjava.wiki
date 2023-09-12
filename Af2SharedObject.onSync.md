@@ -1,5 +1,5 @@
 **Usage**  
-`SharedObject.onSync = function(list) {`  
+`Af2SharedObject.onSync = function(list) {`  
   `return;`  
 `};`
 
@@ -19,21 +19,21 @@ Event handler; invoked when a shared object changes. You should set this method 
 **Example**  
 The following example creates a function that is invoked whenever a property of the shared object so changes:
 
-`so = Af2SharedObject.get('MasterUserList', true);`  
+`so = Af2SharedObject.get("MasterUserList", true);`  
 `// the list parameter is an array of objects containing information`  
 `// about successfully changed properties`  
 `// from the last time onSync() was called`  
 `so.onSync = function(list) {`  
-  `if (list.code === 'success') {`  
-    `// deal with the 'success' case`  
-  `} else if (list.code === 'change') {`  
-    `// deal with the 'change' case`  
-  `} else if (list.code === 'delete') {`  
-    `// deal with the 'delete' case`  
-  `} else if (list.code === 'clear') {`  
-    `// deal with the 'clear' case`  
+  `if (list.code == "success") {`  
+    `// deal with the "success" case`  
+  `} else if (list.code == "change") {`  
+    `// deal with the "change" case`  
+  `} else if (list.code == "delete") {`  
+    `// deal with the "delete" case`  
+  `} else if (list.code == "clear") {`  
+    `// deal with the "clear" case`  
   `}`  
 `}`  
 
 **See also**  
-[Af2SharedObject.data](https://github.com/affluxis/af2_cscjs/wiki/Af2SharedObject.data)
+[Af2SharedObject.data](https://github.com/affluxis/af2_cscjava/wiki/Af2SharedObject.data)
