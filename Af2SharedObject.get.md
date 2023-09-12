@@ -1,5 +1,5 @@
 **Usage**  
-`SharedObject.get(objectName[, persistence])`  
+`Af2SharedObject.get(objectName[, persistence])`  
 
 **Parameters**  
 `objectName` - The name of the object. Spaces are not allowed in a shared object name.  
