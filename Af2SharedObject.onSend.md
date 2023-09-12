@@ -1,5 +1,5 @@
 **Usage**  
-`so.onSend(info -> {`  
+`so.onSend(infoObject -> {`  
   `// Your code here`  
 `})`
 
