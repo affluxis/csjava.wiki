@@ -3,7 +3,7 @@
 
 **Parameters**  
 `context` - An interface to global information about an application environment.  
-`panel` - An optional number that specifies which capabilities panel to display, as described below.
+`panel` - A number that specifies which capabilities panel to display, as described below.
 
 `0` - Camera and Microphone  
 `2` - Microphone  
