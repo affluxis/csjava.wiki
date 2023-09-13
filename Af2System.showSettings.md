@@ -1,5 +1,5 @@
 **Usage**  
-`Af2System.showSettings(context [, panel])`  
+`Af2System.showSettings(context, panel)`  
 
 **Parameters**  
 `context` - An interface to global information about an application environment.  
