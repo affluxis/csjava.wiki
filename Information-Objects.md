@@ -11,7 +11,6 @@ The Af2NetConnection, Af2NetStream, and Af2SharedObject objects provide an onSta
 `parameters` - any optional parameters sent along with the invocation.
 
 **Af2NetStream information objects**  
-`Af2NetStream.Buffer.Empty`, status, Data is not being received quickly enough to fill the buffer. Data flow will be interrupted until the buffer refills.  
 `Af2NetStream.Pause.Notify`, status, The subscriber has paused playback.  
 `Af2NetStream.Play.Failed`, error, An error has occurred in playback for a reason other than those listed elsewhere in this table, such as the subscriber not having read access.  
 `Af2NetStream.Play.Start`, status, Playback has started.  
