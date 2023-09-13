@@ -2,7 +2,7 @@
 `Af2System.showSettings(context [, panel])`  
 
 **Parameters**  
-`context` - An interface to global information about an application environment. 
+`context` - An interface to global information about an application environment.  
 `panel` - An optional number that specifies which capabilities panel to display, as described below.
 
 `0` - Camera and Microphone  
