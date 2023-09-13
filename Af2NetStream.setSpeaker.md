@@ -1,32 +1,16 @@
 **Usage**  
-`mystream.publish(whatToPublish | false)`  
+`mystream.setSpeaker(mode)`  
 
 **Parameters**  
-`whatToPublish` - A string that identifies the stream. If you pass `false`, the publish operation stops. Subscribers to this stream must pass this same name when they call `Af2NetStream.play`.  
+`mode` - A boolean that specifies audio output medium.  
 
 **Description**  
-Method; sends streaming audio/video from the client to the server. This method is available only to the publisher of the specified stream. You don’t use this command when you want to let a subscriber play a stream that has already been published. For example, assume you have recorded a stream named "allAboutMe." To enable someone to play it back, you need only open a stream for the subscriber to use:
-
-`publishStream = new Af2NetStream(this, someConnection);`  
-`subscribeStream = new Af2NetStream(this, someConnection);`  
-`subscribeStream.play("allAboutMe");`
-
-This method can invoke `Af2NetStream.onStatus` with a number of different information objects. For example, if someone is already publishing on a stream with the specified name, `Af2NetStream.onStatus` is called with a code property of `Af2NetStream.Publish.BadName`.
+Method; sends playback streaming audio to the device's audio output medium. This method is available only to the player of the specified stream.  
 
 **Example**  
-The following example shows how to publish and then play back a stream.
+The following example switches audio output to speaker.
 
-`connection = new Af2NetConnection(this);`  
-`connection.connect("subdomain.domain.com/appName/appInstance");`  
-`srcStream = new Af2NetStream(this, connection);`  
-`srcStream.publish("stephen");`  
-`srcStream.attachVideo(Af2Camera.get(this));`  
-  
-`// To stop publishing and recording`  
-`srcStream.publish(false);`  
-  
-`// To play the recorded stream`  
-`srcStream.play("stephen");`
+`mystream.setSpeaker(true);`  
 
 **See also**  
-[Af2NetConnection.connect](https://github.com/affluxis/af2_cscjava/wiki/Af2NetConnection.connect), [Af2NetStream.play](https://github.com/affluxis/af2_cscjava/wiki/Af2NetStream.play), [Af2NetStream.getRenderer](https://github.com/affluxis/af2_cscjava/wiki/Af2NetStream.getRenderer)
+[Af2NetStream.play](https://github.com/affluxis/af2_cscjava/wiki/Af2NetStream.play)
