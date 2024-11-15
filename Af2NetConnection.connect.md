@@ -23,7 +23,7 @@ To distinguish among different instances of a single application, pass a value f
 **Example**  
 The following example connects to the `funAndGames` application on the server.
 
-`con = new Af2NetConnection();`  
+`con = new Af2NetConnection(activity);`  
 `con.connect("subdomain.domain.com/funAndGames");`
 
 **See also**  
