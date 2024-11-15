@@ -5,4 +5,4 @@ The Af2NetConnection object manages a bidirectional connection between the clien
 * Af2Microphone (object) - for capturing and transmitting audio
 * Af2SharedObject (object) - for sharing data
 
-For information on creating a Af2NetConnection object, see [Constructor for the Af2NetConnection object](https://github.com/affluxis/af2_csjava/wiki/Af2NetConnection-(constructor)).
+For information on creating a Af2NetConnection object, see [Constructor for the Af2NetConnection object](https://github.com/affluxis/af2_cscjava/wiki/Af2NetConnection-(constructor)).
